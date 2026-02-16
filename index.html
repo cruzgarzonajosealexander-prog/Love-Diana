@@ -1,86 +1,21 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Para Diana 💙</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: 'Arial', sans-serif;
-      background: linear-gradient(#cce7ff, #ffffff);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-      text-align: center;
-    }
-
-    .card {
-      background: white;
-      padding: 30px;
-      border-radius: 20px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-      max-width: 400px;
-      animation: fade 0.6s;
-    }
-
-    @keyframes fade {
-      from {opacity: 0; transform: scale(0.95);}
-      to {opacity: 1; transform: scale(1);}
-    }
-
-    img {
-      width: 150px;
-      margin-bottom: 20px;
-    }
-
-    button {
-      margin-top: 20px;
-      padding: 10px 20px;
-      border: none;
-      background: #5fa8ff;
-      color: white;
-      font-size: 16px;
-      border-radius: 10px;
-      cursor: pointer;
-    }
-
-    button:hover {
-      background: #3f8cff;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Letter to Diana</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; }
+        h1 { color: pink; }
+        p { margin: 20px 0; }
+    </style>
 </head>
 <body>
-
-  <div class="card">
-    <img id="img" src="https://i.imgur.com/1Q9Z1Zm.png" alt="Snoopy">
-    <p id="text"></p>
-    <button onclick="nextPage()">Toca aquí 💙</button>
-  </div>
-
-  <script>
-    const pages = [
-      "Hola Diana 💕\n\nTengo algo especial que decirte…",
-      "Esta no es una carta cualquiera.\nEs una que puedes abrir cuando quieras 💌",
-      "Quiero que sepas lo importante que eres para mí.",
-      "Cada momento contigo vale oro ✨",
-      "Gracias por ser tú, por tu forma de querer.",
-      "Si Snoopy creyera en el amor… seguro sería como el nuestro 🐶💙",
-      "Te quiero mucho, Diana.\n\n— Con amor 💖"
-    ];
-
-    let index = 0;
-    document.getElementById("text").innerText = pages[index];
-
-    function nextPage() {
-      index++;
-      if (index < pages.length) {
-        document.getElementById("text").innerText = pages[index];
-      } else {
-        document.querySelector("button").style.display = "none";
-      }
-    }
-  </script>
-
+    <h1>My Dearest Diana,</h1>
+    <p>From the moment I met you, my life has been brighter; your smile lights up my darkest days and your laughter is a melody I cherish.</p>
+    <p>Every moment spent with you is a treasure. You inspire me to be a better person, and I am grateful for every second we share.</p>
+    <p>I love you more than words can express, and I want to spend the rest of my life making you as happy as you make me.</p>
+    <p>Forever yours,</p>
+    <p>Your loving partner.</p>
 </body>
 </html>
